@@ -93,29 +93,40 @@ h2{
 }
 
 @media (max-width: 600px) {
+    body {
+        padding: 15px 0;
+    }
+
     .container {
-        padding: 20px;
+        width: 100%;
+        padding: 20px 10px;
         gap: 20px;
-        width:90%;
+        box-sizing: border-box;
     }
 
     h2 {
-        font-size: 1.5em;
+        font-size: 1.4em;
+        letter-spacing: 0.05em;
+        text-align: center;
     }
 
-    .game{
-        width: 310px;
-        height: 310px;
+    .game {
+        width: 100%;
+        max-width: 310px;
+        height: auto;
+        aspect-ratio: 1;
         gap: 5px;
-}
+        justify-content: center;
+    }
 
-   .item {
-        width: 72px;
-        height: 72px;
+    .item {
+        width: calc((100% - 15px) / 4);
+        height: auto;
+        aspect-ratio: 1;
         font-size: 2em;
-   }
+    }
 
-   .reset{
-     font-size: 1em;
-   }
+    .reset {
+        font-size: 1em;
+    }
 }
